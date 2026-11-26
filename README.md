@@ -25,3 +25,10 @@ After you edit `.env`, restart the API: `docker compose up -d api`.
 | Glasgow City Archives / Virtual Mitchell | Archive photo references | Link only. Ask archives@glasgowlife.org.uk to reuse images |
 
 See `docs/sources/` for each source's assessment.
+
+### Before you deploy or reuse this
+This repository holds code and metadata only. It contains no images and no map tiles.
+- **Non-commercial only.** Some photos are licensed non-commercial (CC BY-NC), and the NLS/MapTiler map tiles come through a free non-commercial tier. Don't use this commercially unless you have checked every source.
+- **NLS direct layers are for local use only.** Any NLS layer that isn't served through MapTiler needs the National Library of Scotland's permission before you host it publicly.
+- **Link-only sources** (glasgowthenandnow.com, Glasgow City Archives, TheGlasgowStory) must stay link only. Never download or show their images.
+- **Your own keys.** Put your own `MAPTILER_KEY`, `MAPILLARY_TOKEN` and `ANTHROPIC_API_KEY` in `.env`, which git ignores. See `.env.example`.

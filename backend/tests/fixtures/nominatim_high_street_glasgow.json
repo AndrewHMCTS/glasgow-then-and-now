@@ -1,0 +1,173 @@
+[
+ {
+  "place_id": 274707356,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "node",
+  "osm_id": 3735864350,
+  "lat": "55.8593458",
+  "lon": "-4.2399263",
+  "category": "railway",
+  "type": "station",
+  "place_rank": 30,
+  "importance": 0.4096924117123553,
+  "addresstype": "railway",
+  "name": "High Street",
+  "display_name": "High Street, Blackfriars Road, Glasgow Cross, Calton, Glasgow, Glasgow City, Alba / Scotland, G1 1QL, United Kingdom",
+  "address": {
+   "railway": "High Street",
+   "road": "Blackfriars Road",
+   "quarter": "Glasgow Cross",
+   "suburb": "Calton",
+   "city": "Glasgow",
+   "county": "Glasgow City",
+   "ISO3166-2-lvl6": "GB-GLG",
+   "state": "Alba / Scotland",
+   "ISO3166-2-lvl4": "GB-SCT",
+   "postcode": "G1 1QL",
+   "country": "United Kingdom",
+   "country_code": "gb"
+  },
+  "boundingbox": [
+   "55.8543458",
+   "55.8643458",
+   "-4.2449263",
+   "-4.2349263"
+  ]
+ },
+ {
+  "place_id": 274744954,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 4494913,
+  "lat": "55.8587266",
+  "lon": "-4.2416651",
+  "category": "highway",
+  "type": "primary",
+  "place_rank": 26,
+  "importance": 0.306026056337308,
+  "addresstype": "primary",
+  "name": "High Street",
+  "display_name": "High Street, Glasgow Cross, City Centre, Glasgow, Glasgow City, Alba / Scotland, G1 1PU, United Kingdom",
+  "address": {
+   "road": "High Street",
+   "quarter": "Glasgow Cross",
+   "suburb": "City Centre",
+   "city": "Glasgow",
+   "county": "Glasgow City",
+   "ISO3166-2-lvl6": "GB-GLG",
+   "state": "Alba / Scotland",
+   "ISO3166-2-lvl4": "GB-SCT",
+   "postcode": "G1 1PU",
+   "country": "United Kingdom",
+   "country_code": "gb"
+  },
+  "boundingbox": [
+   "55.8569805",
+   "55.8603348",
+   "-4.2433801",
+   "-4.2398226"
+  ]
+ },
+ {
+  "place_id": 274926459,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 685023881,
+  "lat": "55.8607887",
+  "lon": "-4.2382804",
+  "category": "highway",
+  "type": "primary",
+  "place_rank": 26,
+  "importance": 0.306026056337308,
+  "addresstype": "primary",
+  "name": "High Street",
+  "display_name": "High Street, Cathedral Precinct, Calton, Glasgow, Glasgow City, Alba / Scotland, G4 0QT, United Kingdom",
+  "address": {
+   "road": "High Street",
+   "quarter": "Cathedral Precinct",
+   "suburb": "Calton",
+   "city": "Glasgow",
+   "county": "Glasgow City",
+   "ISO3166-2-lvl6": "GB-GLG",
+   "state": "Alba / Scotland",
+   "ISO3166-2-lvl4": "GB-SCT",
+   "postcode": "G4 0QT",
+   "country": "United Kingdom",
+   "country_code": "gb"
+  },
+  "boundingbox": [
+   "55.8603348",
+   "55.8614104",
+   "-4.2398226",
+   "-4.2368082"
+  ]
+ },
+ {
+  "place_id": 274681154,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 4741291,
+  "lat": "55.8568241",
+  "lon": "-4.2437423",
+  "category": "highway",
+  "type": "primary",
+  "place_rank": 26,
+  "importance": 0.306026056337308,
+  "addresstype": "primary",
+  "name": "High Street",
+  "display_name": "High Street, Glasgow Cross, City Centre, Glasgow, Glasgow City, Alba / Scotland, G1 5ES, United Kingdom",
+  "address": {
+   "road": "High Street",
+   "quarter": "Glasgow Cross",
+   "suburb": "City Centre",
+   "city": "Glasgow",
+   "county": "Glasgow City",
+   "ISO3166-2-lvl6": "GB-GLG",
+   "state": "Alba / Scotland",
+   "ISO3166-2-lvl4": "GB-SCT",
+   "postcode": "G1 5ES",
+   "country": "United Kingdom",
+   "country_code": "gb"
+  },
+  "boundingbox": [
+   "55.8564952",
+   "55.8569805",
+   "-4.2439442",
+   "-4.2433801"
+  ]
+ },
+ {
+  "place_id": 274611053,
+  "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+  "osm_type": "way",
+  "osm_id": 595233510,
+  "lat": "55.8568228",
+  "lon": "-4.2434686",
+  "category": "highway",
+  "type": "primary",
+  "place_rank": 26,
+  "importance": 0.306026056337308,
+  "addresstype": "primary",
+  "name": "High Street",
+  "display_name": "High Street, Glasgow Cross, City Centre, Glasgow, Glasgow City, Alba / Scotland, G1 1LX, United Kingdom",
+  "address": {
+   "road": "High Street",
+   "quarter": "Glasgow Cross",
+   "suburb": "City Centre",
+   "city": "Glasgow",
+   "county": "Glasgow City",
+   "ISO3166-2-lvl6": "GB-GLG",
+   "state": "Alba / Scotland",
+   "ISO3166-2-lvl4": "GB-SCT",
+   "postcode": "G1 1LX",
+   "country": "United Kingdom",
+   "country_code": "gb"
+  },
+  "boundingbox": [
+   "55.8566839",
+   "55.8569805",
+   "-4.2435878",
+   "-4.2433801"
+  ]
+ }
+]

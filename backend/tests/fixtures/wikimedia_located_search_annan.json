@@ -1,0 +1,175 @@
+{
+ "batchcomplete": true,
+ "query": {
+  "pages": [
+   {
+    "pageid": 106928347,
+    "ns": 6,
+    "title": "File:Great Explosion of Flour at Glasgow - From a photo by Thomas Annan, Glasgow.jpg",
+    "index": 2,
+    "coordinates": [
+     {
+      "lat": 55.854586,
+      "lon": -4.260026,
+      "primary": true,
+      "globe": "earth"
+     }
+    ],
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Great_Explosion_of_Flour_at_Glasgow_-_From_a_photo_by_Thomas_Annan%2C_Glasgow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "thumbwidth": 640,
+      "thumbheight": 408,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Great_Explosion_of_Flour_at_Glasgow_-_From_a_photo_by_Thomas_Annan%2C_Glasgow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Great_Explosion_of_Flour_at_Glasgow_-_From_a_photo_by_Thomas_Annan,_Glasgow.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/106928347",
+      "extmetadata": {
+       "ObjectName": {
+        "value": "Great Explosion of Flour at Glasgow - From a photo by Thomas Annan, Glasgow",
+        "source": "mediawiki-metadata"
+       },
+       "ImageDescription": {
+        "value": "Aftermath of Glasgow's Tradeston Flour Mills explosion in 1872.",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "1897-07-01",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=Thomas_Annan&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"Thomas Annan (page does not exist)\">Thomas Annan</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "pageid": 64879361,
+    "ns": 6,
+    "title": "File:Annan, Thomas - Tontine Gebäude, Trongate (Zeno Fotografie).jpg",
+    "index": 110,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Annan%2C_Thomas_-_Tontine_Geb%C3%A4ude%2C_Trongate_%28Zeno_Fotografie%29.jpg/960px-Annan%2C_Thomas_-_Tontine_Geb%C3%A4ude%2C_Trongate_%28Zeno_Fotografie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 640,
+      "thumbheight": 519,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Annan%2C_Thomas_-_Tontine_Geb%C3%A4ude%2C_Trongate_%28Zeno_Fotografie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annan,_Thomas_-_Tontine_Geb%C3%A4ude,_Trongate_(Zeno_Fotografie).jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64879361",
+      "extmetadata": {
+       "ObjectName": {
+        "value": "Annan, Thomas - Tontine Gebäude, Trongate (Zeno Fotografie)",
+        "source": "mediawiki-metadata"
+       },
+       "Artist": {
+        "value": "<div class=\"fn value\">\nAnnan, Thomas</div>",
+        "source": "commons-desc-page"
+       },
+       "ImageDescription": {
+        "value": "Annan, Thomas: Tontine Gebäude, Trongate",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "1868<div style=\"display: none;\">date QS:P571,+1868-00-00T00:00:00Z/9</div>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "pageid": 27263776,
+    "ns": 6,
+    "title": "File:Close No. 118 High Street (-6) LACMA M.2008.40.98.6.jpg",
+    "index": 128,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Close_No._118_High_Street_%28-6%29_LACMA_M.2008.40.98.6.jpg/960px-Close_No._118_High_Street_%28-6%29_LACMA_M.2008.40.98.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 640,
+      "thumbheight": 791,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Close_No._118_High_Street_%28-6%29_LACMA_M.2008.40.98.6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Close_No._118_High_Street_(-6)_LACMA_M.2008.40.98.6.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27263776",
+      "extmetadata": {
+       "ObjectName": {
+        "value": "<div class=\"fn\">\nClose No. 118 High Street (#6)</div>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<div class=\"fn value\">\nThomas Annan (Scotland, Glasgow, 1829-1887)</div>",
+        "source": "commons-desc-page"
+       },
+       "ImageDescription": {
+        "value": "<br>\n<dl><dd>Scotland, 1868, printed 1900</dd>\n<dd>Photographs</dd>\n<dd>Photogravure</dd>\n<dd>The Marjorie and Leonard Vernon Collection, gift of The Annenberg Foundation, acquired from Carol Vernon and Robert Turbin (M.2008.40.98.6)</dd>\n<dd><a rel=\"nofollow\" class=\"external text\" href=\"http://www.lacma.org/art/collection/photography\">Photography</a></dd></dl>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "Printed 1900",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      }
+     }
+    ]
+   },
+   {
+    "pageid": 85009534,
+    "ns": 6,
+    "title": "File:Portret van James Buchanan Rev. James Buchanan (titel op object), RP-F-2001-7-188-1.jpg",
+    "index": 189,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Portret_van_James_Buchanan_Rev._James_Buchanan_%28titel_op_object%29%2C_RP-F-2001-7-188-1.jpg/960px-Portret_van_James_Buchanan_Rev._James_Buchanan_%28titel_op_object%29%2C_RP-F-2001-7-188-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 640,
+      "thumbheight": 411,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Portret_van_James_Buchanan_Rev._James_Buchanan_%28titel_op_object%29%2C_RP-F-2001-7-188-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Portret_van_James_Buchanan_Rev._James_Buchanan_(titel_op_object),_RP-F-2001-7-188-1.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85009534",
+      "extmetadata": {
+       "ObjectName": {
+        "value": "Portret van James Buchanan Rev. James Buchanan (titel op object), RP-F-2001-7-188-1",
+        "source": "mediawiki-metadata"
+       },
+       "ImageDescription": {
+        "value": "<br><br><big><b>Identificatie</b></big><br><b>Titel(s): </b>Portret van James Buchanan. Rev. James Buchanan (titel op object)<br><b>Objecttype:</b> foto fotomechanische afdruk bladzijde <br><b>Objectnummer:</b> RP-F-2001-7-188-1<br><br><big><b>Vervaardiging</b></big><br><b>Vervaardiger:</b> fotograaf: Thomas Annanprentmaker: anoniem<br><b>Datering:</b> ca. 1860 - in of voor 1870<br><b>Fysieke kenmerken:</b> kooldruk of Woodburytypie<br><b>Materiaal:</b> fotopapier papier <br><b>Techniek:</b> kooldruk / Woodburytypie<br><b>Afmetingen:</b> foto: h 90 mm × b 57 mm<br><br><big><b>Toelichting</b></big><br>Foto voor pagina 9.<br><br><big><b>Onderwerp</b></big><br><b>Wat: </b>functionaries and dignitaries ~ Protestant churches<br><b>Wie:</b> James Buchanan<br><br><big><b>Verwerving en rechten</b></big><br><b>Credit line:</b> Aankoop met steun van de Mondriaan Stichting, het Prins Bernhard Cultuurfonds, het VSBfonds, het Paul Huf Fonds/Rijksmuseum Fonds en het Egbert Kunstfonds<br><b>Verwerving:</b> aankoop 2001<br><b>Copyright:</b> Publiek domein",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "ca. 1860 - in of voor 1870",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Rijksmuseum",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

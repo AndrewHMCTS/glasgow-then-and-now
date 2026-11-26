@@ -1,0 +1,325 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 107137779,
+        "ns": 6,
+        "title": "File:Glasgow Humane Society by the Clyde, c1963 - geograph.org.uk - 2260755.jpg",
+        "index": 3,
+        "coordinates": [
+          {
+            "lat": 55.84943236,
+            "lon": -4.23873604,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Glasgow_Humane_Society_by_the_Clyde%2C_c1963_-_geograph.org.uk_-_2260755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 413,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Glasgow_Humane_Society_by_the_Clyde%2C_c1963_-_geograph.org.uk_-_2260755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 413
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Glasgow_Humane_Society_by_the_Clyde%2C_c1963_-_geograph.org.uk_-_2260755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Glasgow_Humane_Society_by_the_Clyde,_c1963_-_geograph.org.uk_-_2260755.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107137779",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Glasgow Humane Society by the Clyde, c1963 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Glasgow_Humane_Society_by_the_Clyde,_c1963_-_geograph.org.uk_-_2260755.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1963",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/7565\">Donald MacDonald</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Glasgow_Humane_Society_by_the_Clyde,_c1963_-_geograph.org.uk_-_2260755.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 107307608,
+        "ns": 6,
+        "title": "File:Glasgow Botanic Gardens - geograph.org.uk - 2293697.jpg",
+        "index": 4,
+        "coordinates": [
+          {
+            "lat": 55.88178671,
+            "lon": -4.29240442,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 665,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 665
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107307608",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Glasgow Botanic Gardens <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1966-08",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/22742\">Gerald England</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Glasgow_Botanic_Gardens_-_geograph.org.uk_-_2293697.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 126687744,
+        "ns": 6,
+        "title": "File:Cheapside Street fire memorial plaques - geograph.org.uk - 4144580.jpg",
+        "index": 2,
+        "coordinates": [
+          {
+            "lat": 55.85641958,
+            "lon": -4.26949814,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 640,
+            "thumbheight": 339,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 339
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/126687744",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Cheapside Street fire memorial plaques <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-08-24",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/4827\">Thomas Nugent</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Cheapside_Street_fire_memorial_plaques_-_geograph.org.uk_-_4144580.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 128764605,
+        "ns": 6,
+        "title": "File:Fossil Grove, summer 1964 - geograph.org.uk - 4424082.jpg",
+        "index": 6,
+        "coordinates": [
+          {
+            "lat": 55.87677333,
+            "lon": -4.33911194,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg/960px-Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 963,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg/1280px-Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg/960px-Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 963,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg/1280px-Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Fossil_Grove%2C_summer_1964_-_geograph.org.uk_-_4424082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fossil_Grove,_summer_1964_-_geograph.org.uk_-_4424082.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/128764605",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Fossil Grove, summer 1964 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Fossil_Grove,_summer_1964_-_geograph.org.uk_-_4424082.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1964-08",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/10526\">David Douglas</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Fossil_Grove,_summer_1964_-_geograph.org.uk_-_4424082.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 152750053,
+        "ns": 6,
+        "title": "File:Cheapside Street Whisky Bond Fire.jpg",
+        "index": 1,
+        "coordinates": [
+          {
+            "lat": 55.85647472,
+            "lon": -4.26949287,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Cheapside_Street_Whisky_Bond_Fire.jpg/960px-Cheapside_Street_Whisky_Bond_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Cheapside_Street_Whisky_Bond_Fire.jpg/1280px-Cheapside_Street_Whisky_Bond_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Cheapside_Street_Whisky_Bond_Fire.jpg/960px-Cheapside_Street_Whisky_Bond_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Cheapside_Street_Whisky_Bond_Fire.jpg/1280px-Cheapside_Street_Whisky_Bond_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cheapside_Street_Whisky_Bond_Fire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cheapside_Street_Whisky_Bond_Fire.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152750053",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Cheapside Street Whisky Bond Fire (1960 fire in Glasgow, Scotland)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "17 September 2024 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frombowen&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frombowen (page does not exist)\">Frombowen</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 163844964,
+        "ns": 6,
+        "title": "File:Kirklee Terrace Glasgow G12, 1968 - geograph.org.uk - 7560298.jpg",
+        "index": 5,
+        "coordinates": [
+          {
+            "lat": 55.88035604,
+            "lon": -4.29679672,
+            "primary": true,
+            "globe": "earth"
+          }
+        ],
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg/960px-Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 640,
+            "thumbheight": 457,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg/1280px-Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg/960px-Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 640,
+              "height": 457,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg/1280px-Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kirklee_Terrace_Glasgow_G12%2C_1968_-_geograph.org.uk_-_7560298.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirklee_Terrace_Glasgow_G12,_1968_-_geograph.org.uk_-_7560298.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/163844964",
+            "extmetadata": {
+              "ImageDescription": {
+                "value": "Kirklee Terrace Glasgow G12, 1968 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Kirklee_Terrace_Glasgow_G12,_1968_-_geograph.org.uk_-_7560298.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1968-04",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.geograph.org.uk/profile/560\">David Hawgood</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Kirklee_Terrace_Glasgow_G12,_1968_-_geograph.org.uk_-_7560298.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

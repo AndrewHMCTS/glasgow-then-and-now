@@ -1,0 +1,52 @@
+# Hand-geolocated references to sources whose images we may NOT rehost.
+# Every entry is ingested with rights=link_only: metadata and an outbound link only.
+# Coordinates are approximate and were placed by hand from the text of each post.
+entries:
+  - id: gtn-forgotten-castle
+    source: glasgowthenandnow
+    title: "Glasgow's Forgotten Castle (Bishop's Castle, Castle Street)"
+    description: Essay on the medieval Bishop's Castle that stood beside Glasgow Cathedral on Castle Street.
+    date: 12th century-1792
+    lat: 55.8626
+    lon: -4.2357
+    street: Castle Street
+    city: Glasgow
+    page_url: https://glasgowthenandnow.com/2020/06/22/glasgows-forgotten-castle/
+    licence: All rights reserved (no licence stated)
+    attribution: glasgowthenandnow.com
+  - id: gtn-university-old-college
+    source: glasgowthenandnow
+    title: "Glasgow's University, Est. 1451: the Old College on High Street"
+    description: The university's High Street site from c.1460 until its move west to Gilmorehill in 1870.
+    date: c.1460-1870
+    lat: 55.8587
+    lon: -4.2393
+    street: High Street
+    city: Glasgow
+    page_url: https://glasgowthenandnow.com/2020/06/16/glasgows-university-est-1451-c-1460-c-1650-1870/
+    licence: All rights reserved (no licence stated)
+    attribution: glasgowthenandnow.com
+  - id: gtn-university-gilmorehill
+    source: glasgowthenandnow
+    title: "Glasgow's University moves to Gilmorehill (1870)"
+    description: The 1870 move of the university from High Street to Gilmorehill in the West End.
+    date: "1870"
+    lat: 55.8721
+    lon: -4.2882
+    street: University Avenue
+    city: Glasgow
+    page_url: https://glasgowthenandnow.com/2020/06/16/glasgows-university-est-1451-c-1460-c-1650-1870/
+    licence: All rights reserved (no licence stated)
+    attribution: glasgowthenandnow.com
+  - id: gca-p1036
+    source: glasgow_city_archives
+    title: "Group of boys, Govan, c1910 (Glasgow City Archives ref P1036)"
+    description: Search the City Archives catalogue for reference P1036. To reuse the image, ask archives@glasgowlife.org.uk for permission.
+    date: c.1910
+    lat: 55.8617
+    lon: -4.3125
+    street: Govan Road
+    city: Glasgow
+    page_url: https://cityarchives.glasgowlife.org.uk/
+    licence: © Glasgow Life, Glasgow City Archives
+    attribution: Glasgow City Archives

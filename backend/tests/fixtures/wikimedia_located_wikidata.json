@@ -1,0 +1,81 @@
+{
+ "entities": {
+  "Q17567391": {
+   "type": "item",
+   "id": "Q17567391",
+   "claims": {
+    "P625": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P625",
+       "hash": "5320f0fe3a9ba3816e9a8bfcab20eb4b7aef826e",
+       "datavalue": {
+        "value": {
+         "latitude": 55.8618,
+         "longitude": -4.23633,
+         "altitude": null,
+         "precision": 1e-06,
+         "globe": "http://www.wikidata.org/entity/Q2"
+        },
+        "type": "globecoordinate"
+       },
+       "datatype": "globe-coordinate"
+      },
+      "type": "statement",
+      "id": "Q17567391$2AF423F8-5F9E-43D1-8683-8D65A043ED50",
+      "rank": "normal",
+      "references": [
+       {
+        "hash": "8f9483e948b74a771e8a008f869e6f6d738bb014",
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "hash": "ed3e61d36a1cf6dd2f07992a4f4ca0471e28305c",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 19842847,
+             "id": "Q19842847"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P248"
+        ]
+       }
+      ]
+     }
+    ],
+    "P31": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P31",
+       "hash": "8c9dc3b2619cb3d4178c378597ab3cb284e3d3e1",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 179700,
+         "id": "Q179700"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "id": "Q17567391$a5ca9ad2-4c7b-3d81-ebd8-65b91c1f7cf6",
+      "rank": "normal"
+     }
+    ]
+   }
+  }
+ },
+ "success": 1
+}
